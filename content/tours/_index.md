@@ -42,7 +42,7 @@ tour_cta:
 
 ### Daily Tour Schedule
 
-* Rosendale Dairy: Thursday & some Saturday Mornings. By appointment. Call [(920)-759-4673](tel:920-759-4673)
+* Rosendale Dairy: Limited availability. By appointment. Call [(920)-759-4673](tel:920-759-4673)
 * Tidy View or New Chester dairies: By appointment. Call [(920)-759-4673](tel:920-759-4673)
 
 ### Tour Rules & Regulations
