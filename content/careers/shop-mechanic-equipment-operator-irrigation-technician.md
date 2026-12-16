@@ -1,13 +1,12 @@
 ---
 _schema: default
 title: Shop Mechanic, Equipment Operator & Irrigation Technician (Grand Marsh)
-draft: false
+draft: true
 layout: careers-single
 seo:
   page_title:
-  meta_description: >-
-    Tillage and planting with a modern fleet of equipment; well and pivot
-    repair, along with various other tasks depending on the season.
+  meta_description: Tillage and planting with a modern fleet of equipment; well
+    and pivot repair, along with various other tasks depending on the season.
   featured_image:
   featured_image_alt:
 location:
@@ -20,8 +19,7 @@ job_type: Full Time
 date: 2026-07-29T08:00:00Z
 button:
   enabled: true
-  button_url: >-
-    https://www.indeed.com/job/shop-mechanic-equipment-operator-irrigation-technician-b86fe558991c92e0
+  button_url: https://www.indeed.com/job/shop-mechanic-equipment-operator-irrigation-technician-b86fe558991c92e0
   button_text: Apply Now
   open_in_new_tab: true
 ---
